@@ -1,0 +1,23 @@
+:root {
+  /* 🎨 ألوان رئيسية */
+  --primary: #2563eb; /* أزرق طبي */
+  --primary-light: #3b82f6;
+  --primary-dark: #1e40af;
+
+  --accent: #10b981; /* أخضر صحي */
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --info: #06b6d4;
+
+  /* 🌈 ألوان الخلفيات */
+  --bg-light: #f9fafb;
+  --bg-card: #ffffff;
+
+  /* 🖋️ ألوان النصوص */
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+
+  /* 🧩 إعدادات عامة */
+  --border-radius: 0.75rem;
+  --transition-speed: 0.3s;
+}
